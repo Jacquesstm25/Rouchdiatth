@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Pour Rouchdiath 💖</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      padding: 20px;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.2);
+      max-width: 400px;
+    }
+
+    h1 {
+      font-size: 2em;
+      color: #d6336c;
+      margin-bottom: 20px;
+    }
+
+    .heart {
+      font-size: 60px;
+      color: #e63946;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .heart:hover {
+      transform: scale(1.2);
+    }
+
+    .message {
+      display: none;
+      margin-top: 20px;
+      font-size: 1.1em;
+      color: #444;
+      line-height: 1.6em;
+    }
+
+    .visible {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Un petit clic, Rouchdiath 💌</h1>
+    <div class="heart" onclick="revealMessage()">❤️</div>
+    <div class="message" id="message">
+      Depuis que je te connais, mon monde a changé. <br>
+      Tu es spéciale, unique, précieuse.<br>
+      Et je voulais juste te le dire, simplement :<br>
+      <strong>Je tiens à toi profondément ma petite 💖</strong>
+    </div>
+  </div>
+
+  <script>
+    function revealMessage() {
+      document.getElementById('message').classList.add('visible');
+    }
+  </script>
+
+</body>
+</html>
